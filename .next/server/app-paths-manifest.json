@@ -1,0 +1,8 @@
+{
+  "/(community)/contactus/page": "app/(community)/contactus/page.js",
+  "/(community)/profile/page": "app/(community)/profile/page.js",
+  "/(content)/home/page": "app/(content)/home/page.js",
+  "/cart/page": "app/cart/page.js",
+  "/search/page": "app/search/page.js",
+  "/(categories)/ribbonflowers/page": "app/(categories)/ribbonflowers/page.js"
+}
